@@ -1,0 +1,1093 @@
+{
+  "rootFolder": "/home/dixon/Web/scholarship-system",
+  "analyzedAt": "2026-07-23T08:54:09.614Z",
+  "rootStructure": [
+    {
+      "name": ".gitattributes",
+      "type": "file",
+      "size": 186,
+      "lines": 12
+    },
+    {
+      "name": ".gitignore",
+      "type": "file",
+      "size": 341,
+      "lines": 28
+    },
+    {
+      "name": "README.md",
+      "type": "file",
+      "size": 3700,
+      "lines": 59
+    },
+    {
+      "name": "TODO.md",
+      "type": "file",
+      "size": 1672,
+      "lines": 30
+    },
+    {
+      "name": "app",
+      "type": "dir"
+    },
+    {
+      "name": "artisan",
+      "type": "file",
+      "size": 425,
+      "lines": 19
+    },
+    {
+      "name": "bootstrap",
+      "type": "dir"
+    },
+    {
+      "name": "composer.json",
+      "type": "file",
+      "size": 3159,
+      "lines": 94
+    },
+    {
+      "name": "composer.lock",
+      "type": "file",
+      "size": 348025,
+      "lines": 9431
+    },
+    {
+      "name": "config",
+      "type": "dir"
+    },
+    {
+      "name": "database",
+      "type": "dir"
+    },
+    {
+      "name": "package-lock.json",
+      "type": "file",
+      "size": 92191,
+      "lines": 2297
+    },
+    {
+      "name": "package.json",
+      "type": "file",
+      "size": 779,
+      "lines": 30
+    },
+    {
+      "name": "phpunit.xml",
+      "type": "file",
+      "size": 1322,
+      "lines": 37
+    },
+    {
+      "name": "public",
+      "type": "dir"
+    },
+    {
+      "name": "resources",
+      "type": "dir"
+    },
+    {
+      "name": "routes",
+      "type": "dir"
+    },
+    {
+      "name": "storage",
+      "type": "dir"
+    },
+    {
+      "name": "tests",
+      "type": "dir"
+    },
+    {
+      "name": "vendor",
+      "type": "dir"
+    },
+    {
+      "name": "vite.config.js",
+      "type": "file",
+      "size": 312,
+      "lines": 15
+    }
+  ],
+  "rootFileSnippets": {
+    "README.md": [
+      "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg\" width=\"400\" alt=\"Laravel Logo\"></a></p>",
+      "",
+      "<p align=\"center\">",
+      "<a href=\"https://github.com/laravel/framework/actions\"><img src=\"https://github.com/laravel/framework/workflows/tests/badge.svg\" alt=\"Build Status\"></a>",
+      "<a href=\"https://packagist.org/packages/laravel/framework\"><img src=\"https://img.shields.io/packagist/dt/laravel/framework\" alt=\"Total Downloads\"></a>",
+      "<a href=\"https://packagist.org/packages/laravel/framework\"><img src=\"https://img.shields.io/packagist/v/laravel/framework\" alt=\"Latest Stable Version\"></a>",
+      "<a href=\"https://packagist.org/packages/laravel/framework\"><img src=\"https://img.shields.io/packagist/l/laravel/framework\" alt=\"License\"></a>",
+      "</p>",
+      "",
+      "## About Laravel"
+    ],
+    "TODO.md": [
+      "# Scholarship System - Error Fix & Production Readiness Plan",
+      "",
+      "## Phase 1: Critical 500 Error Fixes",
+      "- [x] **University Dashboard View** - Rewrote with proper university-specific content, charts, and variable bindings",
+      "- [x] **Student Dashboard** - Fixed route reference `student.payment` -> `student.applications.show`",
+      "- [x] **PaymentController** - Added missing `success()` method with proper route redirects",
+      "",
+      "## Phase 2: Create Missing Error Views",
+      "- [x] **403.blade.php** - Forbidden error page",
+      "- [x] **500.blade.php** - Server error page"
+    ],
+    "artisan": [
+      "#!/usr/bin/env php",
+      "<?php",
+      "",
+      "use Illuminate\\Foundation\\Application;",
+      "use Symfony\\Component\\Console\\Input\\ArgvInput;",
+      "",
+      "define('LARAVEL_START', microtime(true));",
+      "",
+      "// Register the Composer autoloader...",
+      "require __DIR__.'/vendor/autoload.php';"
+    ],
+    "composer.json": [
+      "{",
+      "\"$schema\": \"https://getcomposer.org/schema.json\",",
+      "\"name\": \"laravel/laravel\",",
+      "\"type\": \"project\",",
+      "\"description\": \"The skeleton application for the Laravel framework.\",",
+      "\"keywords\": [\"laravel\", \"framework\"],",
+      "\"license\": \"MIT\",",
+      "\"require\": {",
+      "\"php\": \"^8.3\",",
+      "\"laravel/framework\": \"^13.8\","
+    ],
+    "composer.lock": [
+      "{",
+      "\"_readme\": [",
+      "\"This file locks the dependencies of your project to a known state\",",
+      "\"Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies\",",
+      "\"This file is @generated automatically\"",
+      "],",
+      "\"content-hash\": \"47b57b94b688e801dfa6f9c27b3f512c\",",
+      "\"packages\": [",
+      "{",
+      "\"name\": \"brick/math\","
+    ],
+    "package-lock.json": [
+      "{",
+      "\"name\": \"scholarship-system\",",
+      "\"lockfileVersion\": 3,",
+      "\"requires\": true,",
+      "\"packages\": {",
+      "\"\": {",
+      "\"dependencies\": {",
+      "\"@fortawesome/fontawesome-free\": \"^7.3.0\",",
+      "\"aos\": \"^2.3.1\",",
+      "\"axios\": \"^1.18.1\","
+    ],
+    "package.json": [
+      "{",
+      "\"$schema\": \"https://www.schemastore.org/package.json\",",
+      "\"private\": true,",
+      "\"type\": \"module\",",
+      "\"scripts\": {",
+      "\"build\": \"vite build\",",
+      "\"dev\": \"vite\"",
+      "},",
+      "\"devDependencies\": {",
+      "\"@popperjs/core\": \"^2.11.6\","
+    ],
+    "phpunit.xml": [
+      "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "<phpunit xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"",
+      "xsi:noNamespaceSchemaLocation=\"vendor/phpunit/phpunit/phpunit.xsd\"",
+      "bootstrap=\"vendor/autoload.php\"",
+      "colors=\"true\"",
+      ">",
+      "<testsuites>",
+      "<testsuite name=\"Unit\">",
+      "<directory>tests/Unit</directory>",
+      "</testsuite>"
+    ],
+    "vite.config.js": [
+      "import { defineConfig } from 'vite';",
+      "import laravel from 'laravel-vite-plugin';",
+      "",
+      "export default defineConfig({",
+      "plugins: [",
+      "laravel({",
+      "input: [",
+      "'resources/sass/app.scss',",
+      "'resources/js/app.js',",
+      "],"
+    ]
+  },
+  "importantFolders": [
+    {
+      "path": "app",
+      "category": "frontend",
+      "fileCount": 84,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "app/Services",
+      "category": "backend",
+      "fileCount": 9,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "config",
+      "category": "config",
+      "fileCount": 11,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "public",
+      "category": "assets",
+      "fileCount": 4,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "resources/js/components",
+      "category": "frontend",
+      "fileCount": 1,
+      "primaryLanguage": "JavaScript"
+    },
+    {
+      "path": "resources/views/admin/applications",
+      "category": "frontend",
+      "fileCount": 1,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "resources/views/admin/settings",
+      "category": "config",
+      "fileCount": 0
+    },
+    {
+      "path": "resources/views/components",
+      "category": "frontend",
+      "fileCount": 1,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "resources/views/layouts",
+      "category": "build",
+      "fileCount": 1,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "resources/views/student/applications",
+      "category": "frontend",
+      "fileCount": 4,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "resources/views/student/documents",
+      "category": "docs",
+      "fileCount": 0
+    },
+    {
+      "path": "routes",
+      "category": "build",
+      "fileCount": 2,
+      "primaryLanguage": "PHP"
+    },
+    {
+      "path": "storage/app",
+      "category": "frontend",
+      "fileCount": 3
+    },
+    {
+      "path": "storage/app/public",
+      "category": "assets",
+      "fileCount": 1
+    },
+    {
+      "path": "storage/framework/testing",
+      "category": "tests",
+      "fileCount": 1
+    },
+    {
+      "path": "tests",
+      "category": "tests",
+      "fileCount": 3,
+      "primaryLanguage": "PHP"
+    }
+  ],
+  "readmeParagraphs": {
+    "root": "<p align=\"center\"><a href=\"https://laravel.com\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg\" width=\"400\" alt=\"Laravel Logo\"></a></p>"
+  },
+  "totals": {
+    "numFiles": 258,
+    "numDirs": 77,
+    "totalSizeBytes": 4169931,
+    "totalLinesOfCode": 41775
+  },
+  "fileCategories": {
+    "other": 29,
+    "documentation": 3,
+    "source": 197,
+    "config": 28,
+    "build": 1
+  },
+  "linesOfCodePerLanguage": {
+    "PHP": 41678,
+    "JavaScript": 97
+  },
+  "filesPerLanguage": {
+    "PHP": 193,
+    "JavaScript": 4
+  },
+  "projectTypes": [
+    "JavaScript/Node.js",
+    "PHP (Composer)"
+  ],
+  "frameworks": [
+    "React",
+    "Vite"
+  ],
+  "entryPoints": [],
+  "ciCdTools": [],
+  "packageManagers": [
+    "npm/yarn",
+    "composer"
+  ],
+  "topLevelDirectories": [
+    {
+      "name": "resources",
+      "numFiles": 50,
+      "totalLoc": 14008,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "app",
+      "numFiles": 84,
+      "totalLoc": 9111,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "bootstrap",
+      "numFiles": 7,
+      "totalLoc": 7947,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "storage",
+      "numFiles": 44,
+      "totalLoc": 7104,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "database",
+      "numFiles": 36,
+      "totalLoc": 1706,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "config",
+      "numFiles": 11,
+      "totalLoc": 1251,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "routes",
+      "numFiles": 2,
+      "totalLoc": 564,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "tests",
+      "numFiles": 3,
+      "totalLoc": 48,
+      "dominantLanguage": "PHP"
+    },
+    {
+      "name": "public",
+      "numFiles": 4,
+      "totalLoc": 21,
+      "dominantLanguage": "PHP"
+    }
+  ],
+  "detailedDirectories": [
+    {
+      "path": "resources",
+      "name": "resources",
+      "level": 1,
+      "numFiles": 50,
+      "totalLoc": 14008,
+      "dominantLanguage": "PHP",
+      "category": "General",
+      "description": "General module with 50 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "resources/views",
+          "name": "views",
+          "level": 2,
+          "numFiles": 43,
+          "totalLoc": 13813,
+          "dominantLanguage": "PHP",
+          "category": "Views/Templates",
+          "description": "Views/Templates module with 43 files (PHP)",
+          "subdirectories": [
+            {
+              "path": "resources/views/auth",
+              "name": "auth",
+              "level": 3,
+              "numFiles": 8,
+              "totalLoc": 1668,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 8 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "resources/views/admin",
+              "name": "admin",
+              "level": 3,
+              "numFiles": 3,
+              "totalLoc": 848,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 3 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "resources/views/emails",
+              "name": "emails",
+              "level": 3,
+              "numFiles": 4,
+              "totalLoc": 293,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 4 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "resources/views/errors",
+              "name": "errors",
+              "level": 3,
+              "numFiles": 5,
+              "totalLoc": 155,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 5 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "resources/views/components",
+              "name": "components",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 114,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 1 files (PHP)",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "resources/lang",
+          "name": "lang",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 113,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 1 files (PHP)",
+          "subdirectories": [
+            {
+              "path": "resources/lang/en",
+              "name": "en",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 113,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 1 files (PHP)",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "resources/js",
+          "name": "js",
+          "level": 2,
+          "numFiles": 3,
+          "totalLoc": 82,
+          "dominantLanguage": "JavaScript",
+          "category": "General",
+          "description": "General module with 3 files (JavaScript)",
+          "subdirectories": [
+            {
+              "path": "resources/js/components",
+              "name": "components",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 31,
+              "dominantLanguage": "JavaScript",
+              "category": "General",
+              "description": "General module with 1 files (JavaScript)",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "resources/sass",
+          "name": "sass",
+          "level": 2,
+          "numFiles": 2,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 2 files",
+          "subdirectories": []
+        },
+        {
+          "path": "resources/css",
+          "name": "css",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 1 files",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "app",
+      "name": "app",
+      "level": 1,
+      "numFiles": 84,
+      "totalLoc": 9111,
+      "dominantLanguage": "PHP",
+      "category": "Application",
+      "description": "Application module with 84 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "app/Http",
+          "name": "Http",
+          "level": 2,
+          "numFiles": 45,
+          "totalLoc": 4886,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 45 files (PHP)",
+          "subdirectories": [
+            {
+              "path": "app/Http/Controllers",
+              "name": "Controllers",
+              "level": 3,
+              "numFiles": 28,
+              "totalLoc": 4252,
+              "dominantLanguage": "PHP",
+              "category": "Controllers",
+              "description": "Controllers module with 28 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "app/Http/Middleware",
+              "name": "Middleware",
+              "level": 3,
+              "numFiles": 10,
+              "totalLoc": 377,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 10 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "app/Http/Requests",
+              "name": "Requests",
+              "level": 3,
+              "numFiles": 6,
+              "totalLoc": 180,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 6 files (PHP)",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "app/Models",
+          "name": "Models",
+          "level": 2,
+          "numFiles": 12,
+          "totalLoc": 812,
+          "dominantLanguage": "PHP",
+          "category": "Models/Entities",
+          "description": "Models/Entities module with 12 files (PHP)",
+          "subdirectories": []
+        },
+        {
+          "path": "app/Console",
+          "name": "Console",
+          "level": 2,
+          "numFiles": 7,
+          "totalLoc": 566,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 7 files (PHP)",
+          "subdirectories": [
+            {
+              "path": "app/Console/Commands",
+              "name": "Commands",
+              "level": 3,
+              "numFiles": 6,
+              "totalLoc": 519,
+              "dominantLanguage": "PHP",
+              "category": "General",
+              "description": "General module with 6 files (PHP)",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "app/Mail",
+          "name": "Mail",
+          "level": 2,
+          "numFiles": 5,
+          "totalLoc": 229,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 5 files (PHP)",
+          "subdirectories": []
+        },
+        {
+          "path": "app/Policies",
+          "name": "Policies",
+          "level": 2,
+          "numFiles": 3,
+          "totalLoc": 165,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 3 files (PHP)",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "bootstrap",
+      "name": "bootstrap",
+      "level": 1,
+      "numFiles": 7,
+      "totalLoc": 7947,
+      "dominantLanguage": "PHP",
+      "category": "General",
+      "description": "General module with 7 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "bootstrap/cache",
+          "name": "cache",
+          "level": 2,
+          "numFiles": 5,
+          "totalLoc": 7918,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 5 files (PHP)",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "storage",
+      "name": "storage",
+      "level": 1,
+      "numFiles": 44,
+      "totalLoc": 7104,
+      "dominantLanguage": "PHP",
+      "category": "General",
+      "description": "General module with 44 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "storage/framework",
+          "name": "framework",
+          "level": 2,
+          "numFiles": 14,
+          "totalLoc": 7104,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 14 files (PHP)",
+          "subdirectories": [
+            {
+              "path": "storage/framework/views",
+              "name": "views",
+              "level": 3,
+              "numFiles": 9,
+              "totalLoc": 7104,
+              "dominantLanguage": "PHP",
+              "category": "Views/Templates",
+              "description": "Views/Templates module with 9 files (PHP)",
+              "subdirectories": []
+            },
+            {
+              "path": "storage/framework/cache",
+              "name": "cache",
+              "level": 3,
+              "numFiles": 2,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 2 files",
+              "subdirectories": []
+            },
+            {
+              "path": "storage/framework/sessions",
+              "name": "sessions",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 1 files",
+              "subdirectories": []
+            },
+            {
+              "path": "storage/framework/testing",
+              "name": "testing",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "Testing",
+              "description": "Testing module with 1 files",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "storage/debugbar",
+          "name": "debugbar",
+          "level": 2,
+          "numFiles": 25,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 25 files",
+          "subdirectories": []
+        },
+        {
+          "path": "storage/app",
+          "name": "app",
+          "level": 2,
+          "numFiles": 3,
+          "totalLoc": 0,
+          "category": "Application",
+          "description": "Application module with 3 files",
+          "subdirectories": [
+            {
+              "path": "storage/app/private",
+              "name": "private",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 1 files",
+              "subdirectories": []
+            },
+            {
+              "path": "storage/app/public",
+              "name": "public",
+              "level": 3,
+              "numFiles": 1,
+              "totalLoc": 0,
+              "category": "General",
+              "description": "General module with 1 files",
+              "subdirectories": []
+            }
+          ]
+        },
+        {
+          "path": "storage/logs",
+          "name": "logs",
+          "level": 2,
+          "numFiles": 2,
+          "totalLoc": 0,
+          "category": "General",
+          "description": "General module with 2 files",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "database",
+      "name": "database",
+      "level": 1,
+      "numFiles": 36,
+      "totalLoc": 1706,
+      "dominantLanguage": "PHP",
+      "category": "Data",
+      "description": "Data module with 36 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "database/migrations",
+          "name": "migrations",
+          "level": 2,
+          "numFiles": 20,
+          "totalLoc": 801,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 20 files (PHP)",
+          "subdirectories": []
+        },
+        {
+          "path": "database/seeders",
+          "name": "seeders",
+          "level": 2,
+          "numFiles": 7,
+          "totalLoc": 709,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 7 files (PHP)",
+          "subdirectories": []
+        },
+        {
+          "path": "database/factories",
+          "name": "factories",
+          "level": 2,
+          "numFiles": 7,
+          "totalLoc": 196,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 7 files (PHP)",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "config",
+      "name": "config",
+      "level": 1,
+      "numFiles": 11,
+      "totalLoc": 1251,
+      "dominantLanguage": "PHP",
+      "category": "Configuration",
+      "description": "Configuration module with 11 files (PHP)",
+      "subdirectories": []
+    },
+    {
+      "path": "routes",
+      "name": "routes",
+      "level": 1,
+      "numFiles": 2,
+      "totalLoc": 564,
+      "dominantLanguage": "PHP",
+      "category": "General",
+      "description": "General module with 2 files (PHP)",
+      "subdirectories": []
+    },
+    {
+      "path": "tests",
+      "name": "tests",
+      "level": 1,
+      "numFiles": 3,
+      "totalLoc": 48,
+      "dominantLanguage": "PHP",
+      "category": "Testing",
+      "description": "Testing module with 3 files (PHP)",
+      "subdirectories": [
+        {
+          "path": "tests/Feature",
+          "name": "Feature",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 20,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 1 files (PHP)",
+          "subdirectories": []
+        },
+        {
+          "path": "tests/Unit",
+          "name": "Unit",
+          "level": 2,
+          "numFiles": 1,
+          "totalLoc": 17,
+          "dominantLanguage": "PHP",
+          "category": "General",
+          "description": "General module with 1 files (PHP)",
+          "subdirectories": []
+        }
+      ]
+    },
+    {
+      "path": "public",
+      "name": "public",
+      "level": 1,
+      "numFiles": 4,
+      "totalLoc": 21,
+      "dominantLanguage": "PHP",
+      "category": "General",
+      "description": "General module with 4 files (PHP)",
+      "subdirectories": []
+    }
+  ],
+  "architecturalInsights": {
+    "coreApplications": [
+      {
+        "path": "app",
+        "name": "app",
+        "level": 1,
+        "numFiles": 84,
+        "totalLoc": 9111,
+        "dominantLanguage": "PHP",
+        "category": "Application",
+        "description": "Application module with 84 files (PHP)",
+        "subdirectories": [
+          {
+            "path": "app/Http",
+            "name": "Http",
+            "level": 2,
+            "numFiles": 45,
+            "totalLoc": 4886,
+            "dominantLanguage": "PHP",
+            "category": "General",
+            "description": "General module with 45 files (PHP)",
+            "subdirectories": [
+              {
+                "path": "app/Http/Controllers",
+                "name": "Controllers",
+                "level": 3,
+                "numFiles": 28,
+                "totalLoc": 4252,
+                "dominantLanguage": "PHP",
+                "category": "Controllers",
+                "description": "Controllers module with 28 files (PHP)",
+                "subdirectories": []
+              },
+              {
+                "path": "app/Http/Middleware",
+                "name": "Middleware",
+                "level": 3,
+                "numFiles": 10,
+                "totalLoc": 377,
+                "dominantLanguage": "PHP",
+                "category": "General",
+                "description": "General module with 10 files (PHP)",
+                "subdirectories": []
+              },
+              {
+                "path": "app/Http/Requests",
+                "name": "Requests",
+                "level": 3,
+                "numFiles": 6,
+                "totalLoc": 180,
+                "dominantLanguage": "PHP",
+                "category": "General",
+                "description": "General module with 6 files (PHP)",
+                "subdirectories": []
+              }
+            ]
+          },
+          {
+            "path": "app/Models",
+            "name": "Models",
+            "level": 2,
+            "numFiles": 12,
+            "totalLoc": 812,
+            "dominantLanguage": "PHP",
+            "category": "Models/Entities",
+            "description": "Models/Entities module with 12 files (PHP)",
+            "subdirectories": []
+          },
+          {
+            "path": "app/Console",
+            "name": "Console",
+            "level": 2,
+            "numFiles": 7,
+            "totalLoc": 566,
+            "dominantLanguage": "PHP",
+            "category": "General",
+            "description": "General module with 7 files (PHP)",
+            "subdirectories": [
+              {
+                "path": "app/Console/Commands",
+                "name": "Commands",
+                "level": 3,
+                "numFiles": 6,
+                "totalLoc": 519,
+                "dominantLanguage": "PHP",
+                "category": "General",
+                "description": "General module with 6 files (PHP)",
+                "subdirectories": []
+              }
+            ]
+          },
+          {
+            "path": "app/Mail",
+            "name": "Mail",
+            "level": 2,
+            "numFiles": 5,
+            "totalLoc": 229,
+            "dominantLanguage": "PHP",
+            "category": "General",
+            "description": "General module with 5 files (PHP)",
+            "subdirectories": []
+          },
+          {
+            "path": "app/Policies",
+            "name": "Policies",
+            "level": 2,
+            "numFiles": 3,
+            "totalLoc": 165,
+            "dominantLanguage": "PHP",
+            "category": "General",
+            "description": "General module with 3 files (PHP)",
+            "subdirectories": []
+          }
+        ]
+      }
+    ],
+    "entryPointDetails": [],
+    "serviceArchitecture": {
+      "microservices": [],
+      "monoliths": [],
+      "libraries": []
+    },
+    "layeredArchitecture": {
+      "presentation": [],
+      "business": [],
+      "data": [
+        "database"
+      ],
+      "infrastructure": []
+    }
+  },
+  "largeFiles": [
+    {
+      "path": "storage/logs/laravel.log",
+      "sizeMb": 1.53
+    }
+  ],
+  "dependencies": {
+    "production": [
+      "@fortawesome/fontawesome-free",
+      "aos",
+      "axios",
+      "chart.js",
+      "sweetalert2"
+    ],
+    "development": [
+      "@popperjs/core",
+      "@tailwindcss/vite",
+      "@vitejs/plugin-react",
+      "bootstrap",
+      "concurrently",
+      "laravel-vite-plugin",
+      "react",
+      "react-dom",
+      "sass",
+      "tailwindcss",
+      "vite"
+    ],
+    "total": 16
+  },
+  "complexity": {
+    "averageFileSize": 161.91860465116278,
+    "maxFileSize": 16043.212800000001,
+    "nestedDepth": 0,
+    "estimatedComplexity": "medium"
+  },
+  "gitRepo": {
+    "firstCommitDate": "unknown",
+    "totalCommits": 0,
+    "numContributors": 0,
+    "currentBranch": "master",
+    "remoteUrls": []
+  }
+}
